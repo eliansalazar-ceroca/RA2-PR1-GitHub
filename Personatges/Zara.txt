@@ -1,2 +1,7 @@
 NOM: ZARA
 MÀGIA: NEGRA
+
+Història:
+Zara, la bruixa malvada, va néixer de l'ombra 
+d'un antic bosc encantat, alimentant-se de neguit i 
+enveja fins que la seva ànima es va convertir en tenebra.
